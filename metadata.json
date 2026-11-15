@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "A tactile music player featuring a signature Now Playing stage, Media3 ExoPlayer audio engine, interactive progress scrubber, and local track import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
